@@ -1,13 +1,12 @@
 import telebot
-from commands import report, bill
+from commands import report
 from time import sleep
+from config import TOKEN
 
 # Ваш токен
-TOKEN = '7382989998:AAH4rfawWIEdQtM77Yx7CNWkgjS_RF5Jvnc'
 bot = telebot.TeleBot(TOKEN)
 
 report.register_commands(bot)
-bill.register_commands(bot)
 
 if __name__ == '__main__':
     while True:
